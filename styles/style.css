@@ -1,0 +1,544 @@
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.inter-normal {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* Used in Banner Title Span  */
+@font-face {
+    font-family: "Miama";
+    src: url("../fonts/miama.regular.ttf") format("truetype");
+}
+
+.miama {
+    font-family: "Miama", cursive;
+    font-weight: 400;
+    font-size: 6rem;
+}
+
+/* Shared Styles */
+body {
+    background-color: black;
+    color: white;
+    /* width: 100%; */
+    /* padding: auto 190px; */
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+.text-1 {
+    font-weight: 800;
+    font-size: 3rem;
+}
+
+.text-2 {
+    font-weight: 400;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.primary-btn {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 46px;
+    background-color: #E6533C;
+    border-radius: 35px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.secondary-btn {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 46px;
+    background-color: rgb(28, 27, 27);
+    border-radius: 35px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* Header Background Color */
+header {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header-bgc {
+
+    background: linear-gradient(to right,
+            #111111 100%,
+            #777777 0%);
+}
+
+/* main {
+    padding: 0px 190px;
+} */
+
+/* Nav Bar style */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 190px;
+}
+
+.nav-title {
+    font-weight: 800;
+    font-size: 2.25rem;
+    color: rgba(230, 83, 60, 1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 35px;
+    padding: 12px 10px;
+    gap: 50px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+#home {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 12px;
+    border-radius: 8px;
+    /* border: none; */
+    background-color: rgba(230, 83, 60, 1);
+    ;
+
+}
+
+.navbar i {
+    display: none;
+    /* color: rgba(230, 83, 60, 1); */
+}
+
+
+/* Banner Section Style */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 190px;
+    gap: 160px;
+}
+
+.banner-content {
+    /* margin-left: 190px; */
+    width: 50%;
+}
+
+.banner-title {
+    font-weight: 800;
+    font-size: 4.8rem;
+    line-height: 120%;
+    margin-bottom: 5px;
+}
+
+.banner-description {
+    margin: 28px 0px;
+}
+
+.banner-img img {
+    width: 100%;
+    height: auto;
+}
+
+.btn {
+    margin-bottom: 70px;
+}
+
+/* Change your Habit Section */
+.habit-section {
+    padding: 0px 190px;
+}
+
+.habit-content {
+    /* justify-content: center;
+    align-items: center; */
+    text-align: center;
+}
+
+.habit-title,
+.bmi-title {
+    margin-bottom: 10px;
+}
+
+.habit-img-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.image-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.image-content {
+    text-align: center;
+}
+
+.image img {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+/* Key features */
+.key-features {
+    padding: 0px 190px;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    border: 1px solid #777777;
+    padding: 15px 30px;
+    box-shadow: 0px 6px 20px 0px rgba(41, 40, 40, 0.5);
+    border-radius: 8px;
+}
+
+.icon-content {
+    text-align: center;
+}
+
+.feature i {
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Run an Extra Mile Easily  */
+.run-easily {
+    padding: 0px 190px;
+    margin-top: 50px;
+}
+
+.run-container,
+.bim-calculator {
+    display: flex;
+    padding: 40px 50px;
+    background-color: rgba(34, 34, 34, 1);
+    border-radius: 18px;
+    gap: 100px;
+    align-items: center;
+}
+
+.run-title {
+    margin-bottom: 10px;
+}
+
+.run-img img {
+    width: 100%;
+    border-radius: 18%;
+    padding: 30px;
+}
+
+/* BMI Calculator */
+.bim-calculator {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 180px;
+    gap: 170px;
+}
+
+.bmi-contant {
+    text-align: center;
+}
+
+.bmi-form {
+    margin-top: 10px;
+}
+
+.bmi-table-title,
+.form-title {
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table,
+th,
+td {
+    border: 1px solid #777777;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+table th {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+table td {
+    font-weight: 400;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-title {
+    margin-bottom: 10px;
+}
+
+.form {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+form input {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px 0px;
+
+}
+
+select {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    color: white;
+}
+
+.activity {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* Our Teams */
+.team-content {
+    text-align: center;
+}
+
+.team-title {
+    margin-top: 80px;
+    margin-bottom: 15px;
+}
+
+.team-images-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px;
+    gap: 20px;
+}
+
+.trainer-image img {
+    max-width: 100%;
+    width: 327px;
+    height: 272px;
+    border-radius: 10%;
+    /* max-width: 100%;
+    height: auto;
+    margin: 0 auto; */
+}
+
+.text {
+    position: absolute;
+    transform: translateY(-100px);
+    /* right: 19px; */
+    padding-left: 19px;
+}
+
+.image-name {
+    margin-bottom: 5px;
+}
+
+.team-images {
+    background-color: rgba(34, 34, 34, 1);
+    margin: 0px 190px;
+    border-radius: 8px;
+}
+
+/* Footer Style */
+footer {
+    background-color: rgba(34, 34, 34, 1);
+    margin-top: 50px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px 190px;
+    gap: 100px;
+    align-items: center;
+}
+
+footer ul {
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    list-style: none;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+hr {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    /* border: none; */
+    /* margin-bottom: 20px; */
+}
+
+.copyright {
+    font-size: 0.8rem;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Small devices Responsive styles */
+@media screen and (max-width: 576px) {
+
+    /* navbar responsive */
+    .navbar {
+        padding: 20px 20px;
+        align-items: center;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .navbar i {
+        display: block;
+        color: #fff;
+        font-size: 1.8rem;
+    }
+
+    /* banner responsive */
+    .banner {
+        flex-direction: column;
+        padding: 20px 20px;
+    }
+
+    .banner-content {
+        /* margin-left: 190px; */
+        width: 100%;
+    }
+
+    .btn {
+        margin-bottom: 0px;
+    }
+
+    /* Change your Habit Section */
+    .habit-section {
+        padding: 20px 20px;
+    }
+
+    .habit-img-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .image img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* Key features */
+    .key-features {
+        padding: 20PX;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+        /* gap: 20px; */
+    }
+
+    /* Run an Extra Mile Easily */
+    .run-easily {
+        padding: 20px;
+    }
+
+    .run-container,
+    .bim-calculator {
+        flex-direction: column;
+    }
+
+    .run-img img {
+        display: block;
+        padding: 0px;
+        margin: 0 auto;
+    }
+
+    .bim-calculator {
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .bmi-contant {
+        text-align: none;
+    }
+
+    .team-images-container {
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .team-images {
+        margin: 20px;
+    }
+
+    .trainer-image img {
+        display: block;
+        padding: 0px;
+        margin: 0 auto;
+    }
+
+    .text {
+        position: absolute;
+        transform: translateX(50px) translateY(-100px);
+        /* right: 19px; */
+        padding-left: 19px;
+    }
+
+    .footer {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 20px;
+        gap: 50px;
+    }
+}
